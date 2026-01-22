@@ -1,0 +1,24 @@
+Retail Feedback Intelligence: Leveraging LangChain for Multi-Store Sentiment Analysis
+
+This is the assessment from Building LLM Applications With Prompt Engineering, DLI, NVIDIA
+
+BuyBuy Retail: Customer Sentiment & Store Performance Analysis
+Project Overview
+This project focuses on automating the analysis of customer feedback for BuyBuy, a mega retail chain. By processing a dataset of synthetic customer emails, the system identifies key pain points in product categories and highlights specific store locations that are underperforming in terms of customer satisfaction.
+The core of this application is built using LangChain, which orchestrates the Large Language Model (LLM) to extract structured insights from unstructured text data with high precision and speed.
+Objectives
+The primary goal is to build an intelligent processing chain that performs the following tasks:
+•	Sentiment Extraction: Analyze 10 fictitious customer emails to distinguish between praise and complaints.
+•	Product Categorization: Identify which specific product categories are most frequently associated with negative sentiment.
+•	Geographic Analysis: Determine which BuyBuy store location is experiencing the highest volume of customer complaints.
+•	Concise Reporting: Generate a brief, actionable summary of these findings.
+Technical Stack
+1.	Language: Python
+2.	Orchestration: LangChain
+3.	Model: OpenAI GPT (or equivalent LLM)
+4.	Data Format: Synthetic JSON/Text email logs
+How It Works
+•	Input: The system is fed a collection of 10 synthetically generated emails containing store locations, product details, and customer feedback.
+•	Chain Processing: A LangChain LLMChain (or a more modern LCEL implementation) parses the text, identifying the sentiment, product, and location for each entry.
+•	Aggregation: The model aggregates the data to find the "Negative Sentiment Leader" (Product Category) and the "Complaint Hotspot" (Store Location).
+•	Output: A concise string response providing the requested business intelligence.
